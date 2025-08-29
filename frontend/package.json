@@ -1,0 +1,1 @@
+{"name":"speakly-frontend","version":"1.0.0","private":true,"dependencies":{"react":"^18.2.0","react-dom":"^18.2.0","react-scripts":"5.0.1","@chakra-ui/react":"^2.7.2","@emotion/react":"^11.11.0","@emotion/styled":"^11.11.0","framer-motion":"^10.12.16","axios":"^1.5.0"},"scripts":{"start":"react-scripts start","build":"react-scripts build"}}
